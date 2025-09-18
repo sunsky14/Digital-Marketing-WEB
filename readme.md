@@ -1,0 +1,1 @@
+# aku hitam aku bangga
